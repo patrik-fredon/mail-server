@@ -14,4 +14,4 @@ trc = { path = "../trc" }
 hashify = { version = "0.2" }
 
 [dev-dependencies]
-tokio = { version = "1.23", features = ["full"] }
+tokio = { version = "1.38", features = ["full"] }
